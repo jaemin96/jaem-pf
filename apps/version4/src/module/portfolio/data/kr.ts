@@ -159,8 +159,8 @@ export const projectsKr: ProjectItem[] = [
     meta: "사진 공유 서비스",
     thumbnail: "/projects/picvora-thumbnail.png",
     github: "https://github.com/jaemin96/picvora",
-    // TODO: 배포 주소가 있으면 demo에 넣어주세요. 5초 내외 무음 루프 영상(mp4)이 있으면 video에도.
-    // demo: "https://",
+    demo: "https://demos-picvora.vercel.app",
+    // TODO: 5초 내외 무음 루프 영상(mp4)이 있으면 video에 넣어주세요.
     // video: "/projects/picvora-loop.mp4",
     details: [
       "계정 상태별 접근 규칙을 먼저 정리하고 Next.js App Router 미들웨어로 처리했습니다.",

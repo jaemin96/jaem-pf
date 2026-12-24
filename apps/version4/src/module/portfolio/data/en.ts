@@ -155,8 +155,8 @@ export const projectsEn: ProjectItem[] = [
     meta: "Photo sharing",
     thumbnail: "/projects/picvora-thumbnail.png",
     github: "https://github.com/jaemin96/picvora",
-    // TODO: add the deployed URL to demo, and a ~5s silent loop (mp4) to video if you have one.
-    // demo: "https://",
+    demo: "https://demos-picvora.vercel.app",
+    // TODO: add a ~5s silent loop (mp4) to video if you have one.
     // video: "/projects/picvora-loop.mp4",
     details: [
       "Defined access rules per account state up front and enforced them in Next.js App Router middleware.",
