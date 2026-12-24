@@ -5,7 +5,7 @@ import { cn } from "@repo/utils/src";
 import { useLanguage } from "@/shared/contexts";
 
 /**
- * 라이브 데모 패널
+ * 라이브 데모 패널 (블로그 글도 같은 패널에서 연다)
  *
  *  넓은 화면(데스크톱, 큰 태블릿 가로)
  *    1) 데모 링크를 누르면 링크 밑줄이 점(dot)으로 흩어지고, 밑줄 높이 그대로 오른쪽으로 흘러간다.

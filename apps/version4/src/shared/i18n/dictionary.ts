@@ -43,8 +43,8 @@ const ko = {
     label: "데모",
     rebuiltNote: "회사 코드가 아니라, 당시 맡았던 화면을 바탕으로 다시 만든 데모입니다.",
     newTab: "새 탭에서 열기",
-    close: "데모 닫기",
-    loading: "데모 불러오는 중…",
+    close: "닫기",
+    loading: "불러오는 중…",
   },
   /** 재직 기간 표기 (예: 2년 4개월) */
   tenure: (years: number, months: number) =>
@@ -96,8 +96,8 @@ const en: Dictionary = {
     label: "Demos",
     rebuiltNote: "Not company code: rebuilt from the screens I worked on there.",
     newTab: "Open in new tab",
-    close: "Close demo",
-    loading: "Loading demo…",
+    close: "Close",
+    loading: "Loading…",
   },
   tenure: (years, months) =>
     [years && `${years} yr${years > 1 ? "s" : ""}`, months && `${months} mo`].filter(Boolean).join(" "),

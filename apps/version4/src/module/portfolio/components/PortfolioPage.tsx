@@ -62,7 +62,7 @@ function PortfolioContent() {
               posts={recentPosts}
               heading={t.sections.writing}
               moreLabel={t.sections.allPosts}
-              moreHref={blog ?? "#"}
+              moreHref={blog}
             />
           </div>
         ) : (
